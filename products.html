@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Productos - Mi Marca</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <header id="site-header" class="site-header"></header>
+
+    <main class="container">
+      <section class="products">
+        <h1>Servicios</h1>
+        <p>Descubre nuestra línea de servicios dentales y dermatologicos: Endodoncias, Limpiezas y mucho más.</p>
+
+        <div class="product-carousel">
+          <button class="carousel-control prev" aria-label="Anterior">‹</button>
+          <div class="slides-wrapper">
+            <div class="slides">
+              <div class="slide">
+                <img src="img/endodoncias.jpg" alt="Endodoncias" />
+                <div class="slide-info">
+                  <h3>Endodoncias</h3>
+                  <p>Rapidas y eficientes.</p>
+                  <a class="btn btn-primary" href="contact.html">Ver servicio</a>
+                </div>
+              </div>
+              <div class="slide">
+                <img src="img/imagenbase.jpg" alt="Limpiezas" />
+                <div class="slide-info">
+                  <h3>Limpiezas</h3>
+                  <p>Opciones kraft y recicladas, impresión a medida.</p>
+                  <a class="btn btn-primary" href="contact.html">Ver servicio</a>
+                </div>
+              </div>
+              <div class="slide">
+                <img src="img/imagenbase.jpg" alt="Bolsas de Plástico" />
+                <div class="slide-info">
+                  <h3>Bolsas de Plástico</h3>
+                  <p>Para uso industrial y minorista, con opciones recicladas.</p>
+                  <a class="btn btn-primary" href="contact.html">Ver servicio</a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <button class="carousel-control next" aria-label="Siguiente">›</button>
+
+          <div class="thumbs">
+            <button class="thumb" data-index="0" aria-label="Producto 1"></button>
+            <button class="thumb" data-index="1" aria-label="Producto 2"></button>
+            <button class="thumb" data-index="2" aria-label="Producto 3"></button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>© <span id="year"></span> <span id="brand-footer">DentAlex</span>. Todos los derechos reservados.</p>
+      </div>
+    </footer>
+    <!-- Modal para ver producto en detalle -->
+    <div id="product-modal" class="product-modal" aria-hidden="true">
+      <div id="modal-backdrop" class="modal-backdrop"></div>
+      <div class="modal-content" role="dialog" aria-modal="true">
+        <button id="modal-close" class="modal-close" aria-label="Cerrar">×</button>
+        <button id="modal-prev" class="modal-nav prev" aria-label="Anterior imagen">‹</button>
+        <button id="modal-next" class="modal-nav next" aria-label="Siguiente imagen">›</button>
+        <img id="modal-image" src="" alt="" />
+        <div class="modal-details">
+          <h3 id="modal-title"></h3>
+          <p id="modal-desc"></p>
+        </div>
+      </div>
+    </div>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
